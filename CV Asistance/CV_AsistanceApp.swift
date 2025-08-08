@@ -11,7 +11,7 @@ import SwiftUI
 struct CV_AsistanceApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ResumeInputView()
         }
     }
 }

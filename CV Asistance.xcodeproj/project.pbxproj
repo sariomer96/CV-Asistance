@@ -14,6 +14,13 @@
 		17F055432E45DE000023E096 /* CV_AsistanceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17F055422E45DE000023E096 /* CV_AsistanceTests.swift */; };
 		17F0554D2E45DE000023E096 /* CV_AsistanceUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17F0554C2E45DE000023E096 /* CV_AsistanceUITests.swift */; };
 		17F0554F2E45DE000023E096 /* CV_AsistanceUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17F0554E2E45DE000023E096 /* CV_AsistanceUITestsLaunchTests.swift */; };
+		17F0555D2E45DEA40023E096 /* ResumeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17F0555C2E45DEA40023E096 /* ResumeViewModel.swift */; };
+		17F055602E45DFEA0023E096 /* ResumeInputView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17F0555F2E45DFEA0023E096 /* ResumeInputView.swift */; };
+		17F055632E45E16F0023E096 /* AiService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17F055622E45E16F0023E096 /* AiService.swift */; };
+		17F055662E45E2D90023E096 /* ResumeAgent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17F055652E45E2D90023E096 /* ResumeAgent.swift */; };
+		17F055682E45ED120023E096 /* Environment.plist in Resources */ = {isa = PBXBuildFile; fileRef = 17F055672E45ED120023E096 /* Environment.plist */; };
+		17F0556A2E45FD6A0023E096 /* CVFilePicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17F055692E45FD6A0023E096 /* CVFilePicker.swift */; };
+		17F0556D2E45FEE90023E096 /* ZIPFoundation in Frameworks */ = {isa = PBXBuildFile; productRef = 17F0556C2E45FEE90023E096 /* ZIPFoundation */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -44,6 +51,12 @@
 		17F055482E45DE000023E096 /* CV AsistanceUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "CV AsistanceUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		17F0554C2E45DE000023E096 /* CV_AsistanceUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CV_AsistanceUITests.swift; sourceTree = "<group>"; };
 		17F0554E2E45DE000023E096 /* CV_AsistanceUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CV_AsistanceUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		17F0555C2E45DEA40023E096 /* ResumeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResumeViewModel.swift; sourceTree = "<group>"; };
+		17F0555F2E45DFEA0023E096 /* ResumeInputView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResumeInputView.swift; sourceTree = "<group>"; };
+		17F055622E45E16F0023E096 /* AiService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AiService.swift; sourceTree = "<group>"; };
+		17F055652E45E2D90023E096 /* ResumeAgent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResumeAgent.swift; sourceTree = "<group>"; };
+		17F055672E45ED120023E096 /* Environment.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Environment.plist; sourceTree = "<group>"; };
+		17F055692E45FD6A0023E096 /* CVFilePicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CVFilePicker.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -51,6 +64,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				17F0556D2E45FEE90023E096 /* ZIPFoundation in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -74,6 +88,7 @@
 		17F055252E45DDFE0023E096 = {
 			isa = PBXGroup;
 			children = (
+				17F055672E45ED120023E096 /* Environment.plist */,
 				17F055302E45DDFE0023E096 /* CV Asistance */,
 				17F055412E45DE000023E096 /* CV AsistanceTests */,
 				17F0554B2E45DE000023E096 /* CV AsistanceUITests */,
@@ -94,10 +109,15 @@
 		17F055302E45DDFE0023E096 /* CV Asistance */ = {
 			isa = PBXGroup;
 			children = (
+				17F055642E45E2C80023E096 /* Actor */,
+				17F055612E45E15D0023E096 /* Service */,
+				17F0555E2E45DFDC0023E096 /* Views */,
+				17F0555B2E45DE8F0023E096 /* ViewModels */,
 				17F055312E45DDFE0023E096 /* CV_AsistanceApp.swift */,
 				17F055332E45DDFE0023E096 /* ContentView.swift */,
 				17F055352E45DE000023E096 /* Assets.xcassets */,
 				17F055372E45DE000023E096 /* Preview Content */,
+				17F055692E45FD6A0023E096 /* CVFilePicker.swift */,
 			);
 			path = "CV Asistance";
 			sourceTree = "<group>";
@@ -127,6 +147,38 @@
 			path = "CV AsistanceUITests";
 			sourceTree = "<group>";
 		};
+		17F0555B2E45DE8F0023E096 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				17F0555C2E45DEA40023E096 /* ResumeViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		17F0555E2E45DFDC0023E096 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				17F0555F2E45DFEA0023E096 /* ResumeInputView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		17F055612E45E15D0023E096 /* Service */ = {
+			isa = PBXGroup;
+			children = (
+				17F055622E45E16F0023E096 /* AiService.swift */,
+			);
+			path = Service;
+			sourceTree = "<group>";
+		};
+		17F055642E45E2C80023E096 /* Actor */ = {
+			isa = PBXGroup;
+			children = (
+				17F055652E45E2D90023E096 /* ResumeAgent.swift */,
+			);
+			path = Actor;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -143,6 +195,9 @@
 			dependencies = (
 			);
 			name = "CV Asistance";
+			packageProductDependencies = (
+				17F0556C2E45FEE90023E096 /* ZIPFoundation */,
+			);
 			productName = "CV Asistance";
 			productReference = 17F0552E2E45DDFE0023E096 /* CV Asistance.app */;
 			productType = "com.apple.product-type.application";
@@ -215,6 +270,9 @@
 				Base,
 			);
 			mainGroup = 17F055252E45DDFE0023E096;
+			packageReferences = (
+				17F0556B2E45FEE90023E096 /* XCRemoteSwiftPackageReference "ZIPFoundation" */,
+			);
 			productRefGroup = 17F0552F2E45DDFE0023E096 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -231,6 +289,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				17F055682E45ED120023E096 /* Environment.plist in Resources */,
 				17F055392E45DE000023E096 /* Preview Assets.xcassets in Resources */,
 				17F055362E45DE000023E096 /* Assets.xcassets in Resources */,
 			);
@@ -257,6 +316,11 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				17F055632E45E16F0023E096 /* AiService.swift in Sources */,
+				17F055602E45DFEA0023E096 /* ResumeInputView.swift in Sources */,
+				17F055662E45E2D90023E096 /* ResumeAgent.swift in Sources */,
+				17F0555D2E45DEA40023E096 /* ResumeViewModel.swift in Sources */,
+				17F0556A2E45FD6A0023E096 /* CVFilePicker.swift in Sources */,
 				17F055342E45DDFE0023E096 /* ContentView.swift in Sources */,
 				17F055322E45DDFE0023E096 /* CV_AsistanceApp.swift in Sources */,
 			);
@@ -588,6 +652,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		17F0556B2E45FEE90023E096 /* XCRemoteSwiftPackageReference "ZIPFoundation" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/weichsel/ZIPFoundation.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.9.19;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		17F0556C2E45FEE90023E096 /* ZIPFoundation */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 17F0556B2E45FEE90023E096 /* XCRemoteSwiftPackageReference "ZIPFoundation" */;
+			productName = ZIPFoundation;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 17F055262E45DDFE0023E096 /* Project object */;
 }

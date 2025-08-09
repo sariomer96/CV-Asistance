@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		171794C52E4764C80013789C /* CircularScoreView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 171794C42E4764C80013789C /* CircularScoreView.swift */; };
 		17F055322E45DDFE0023E096 /* CV_AsistanceApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17F055312E45DDFE0023E096 /* CV_AsistanceApp.swift */; };
 		17F055342E45DDFE0023E096 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17F055332E45DDFE0023E096 /* ContentView.swift */; };
 		17F055362E45DE000023E096 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 17F055352E45DE000023E096 /* Assets.xcassets */; };
@@ -41,6 +42,7 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		171794C42E4764C80013789C /* CircularScoreView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircularScoreView.swift; sourceTree = "<group>"; };
 		17F0552E2E45DDFE0023E096 /* CV Asistance.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "CV Asistance.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		17F055312E45DDFE0023E096 /* CV_AsistanceApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CV_AsistanceApp.swift; sourceTree = "<group>"; };
 		17F055332E45DDFE0023E096 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
@@ -159,6 +161,7 @@
 			isa = PBXGroup;
 			children = (
 				17F0555F2E45DFEA0023E096 /* ResumeInputView.swift */,
+				171794C42E4764C80013789C /* CircularScoreView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -322,6 +325,7 @@
 				17F0555D2E45DEA40023E096 /* ResumeViewModel.swift in Sources */,
 				17F0556A2E45FD6A0023E096 /* CVFilePicker.swift in Sources */,
 				17F055342E45DDFE0023E096 /* ContentView.swift in Sources */,
+				171794C52E4764C80013789C /* CircularScoreView.swift in Sources */,
 				17F055322E45DDFE0023E096 /* CV_AsistanceApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

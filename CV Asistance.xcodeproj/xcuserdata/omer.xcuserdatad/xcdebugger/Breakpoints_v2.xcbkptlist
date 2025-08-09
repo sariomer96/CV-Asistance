@@ -3,4 +3,84 @@
    uuid = "9DE24AED-C67A-4AFC-9A55-9E2571018C97"
    type = "1"
    version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "8A8197D8-6745-48A5-9520-76E2454BBFD3"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "CV Asistance/ViewModels/ResumeViewModel.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "27"
+            endingLineNumber = "27"
+            landmarkName = "analyzeCV()"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "8A8197D8-6745-48A5-9520-76E2454BBFD3 - 6e4df734282fa0f2"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(5) suspend resume partial function for CV_Asistance.ResumeViewModel.analyzeCV() async -&gt; ()"
+                  moduleName = "CV Asistance"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/omer/Desktop/CV%20Asistance/CV%20Asistance/ViewModels/ResumeViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "27"
+                  endingLineNumber = "27"
+                  offsetFromSymbolStart = "157">
+               </Location>
+               <Location
+                  uuid = "8A8197D8-6745-48A5-9520-76E2454BBFD3 - 25500e1e38f46cf0"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(3) suspend resume partial function for CV_Asistance.ResumeViewModel.analyzeCV() async -&gt; ()"
+                  moduleName = "CV Asistance"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/omer/Desktop/CV%20Asistance/CV%20Asistance/ViewModels/ResumeViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "27"
+                  endingLineNumber = "27"
+                  offsetFromSymbolStart = "298">
+               </Location>
+               <Location
+                  uuid = "8A8197D8-6745-48A5-9520-76E2454BBFD3 - c2d3328920890af3"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(4) suspend resume partial function for CV_Asistance.ResumeViewModel.analyzeCV() async -&gt; ()"
+                  moduleName = "CV Asistance"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/omer/Desktop/CV%20Asistance/CV%20Asistance/ViewModels/ResumeViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "27"
+                  endingLineNumber = "27"
+                  offsetFromSymbolStart = "21">
+               </Location>
+               <Location
+                  uuid = "8A8197D8-6745-48A5-9520-76E2454BBFD3 - 6e4df734282fa0f2"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(5) suspend resume partial function for CV_Asistance.ResumeViewModel.analyzeCV() async -&gt; ()"
+                  moduleName = "CV Asistance"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/omer/Desktop/CV%20Asistance/CV%20Asistance/ViewModels/ResumeViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "27"
+                  endingLineNumber = "27"
+                  offsetFromSymbolStart = "65">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
 </Bucket>

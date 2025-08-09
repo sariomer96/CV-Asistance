@@ -36,7 +36,8 @@ struct ResumeInputView: View {
                 Button("CV'yi Analiz Et") {
                     Task {
                         do {
-                            try await viewModel.analyzeCV()
+                           let res =  try await viewModel.analyzeCV()
+                     
                            
                         } catch {
                             print("Hata oluştu: \(error.localizedDescription)")
@@ -74,6 +75,11 @@ struct ResumeInputView: View {
             .padding()
             .navigationTitle("ResumeAI")
         }
+        if let score = viewModel.score {
+            CircularScoreView(score: score)
+                .padding()
+        }
+
     }
 }
 

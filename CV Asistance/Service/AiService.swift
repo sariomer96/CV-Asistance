@@ -20,6 +20,18 @@ struct OpenRouterResponse: Decodable {
 
 class AIService {
     
+    func extractScore(from text: String) -> Int? {
+        let pattern = #"\*{0,2}Final Score:\*{0,2}\s*(\d{1,3})%"#
+
+
+        if let regex = try? NSRegularExpression(pattern: pattern),
+           let match = regex.firstMatch(in: text, range: NSRange(text.startIndex..., in: text)),
+           let range = Range(match.range(at: 1), in: text) {
+            return Int(text[range])
+        }
+        return nil
+    }
+
     func getAPIKey() -> String {
          
         guard

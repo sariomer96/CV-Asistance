@@ -7,10 +7,12 @@ actor ResumeAgent {
         guard !cvText.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty else {
             throw ResumeAgentError.emptyCV
         }
-
-        // Gerekirse burada preprocessing yapılabilir (örneğin CV metni kırpılabilir vs.)
+ 
         let result = try await aiService.analyzeCV(cvText)
         return result
+    }
+    func getScore(text: String) -> Int {
+        return  aiService.extractScore(from: text) ?? 0
     }
 
     enum ResumeAgentError: Error, LocalizedError {

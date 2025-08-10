@@ -10,7 +10,7 @@ final class ResumeViewModel: ObservableObject {
     @Published var score: Int? = nil
 
     private let agent = ResumeAgent()
-    
+     
     @MainActor
     func analyzeCV() async {
         guard !cvText.isEmpty else {
@@ -22,13 +22,13 @@ final class ResumeViewModel: ObservableObject {
         defer { isAnalyzing = false }
 
         do { 
-            let result = try await agent.analyze(cvText: cvText)
+            let result = try await agent.analyze(cvText: cvText )
             print(result)
             self.score = await agent.getScore(text: result)
             analysisResult = result
             print(self.score!)
         } catch {
-            errorMessage = "Bir hata oluştu: \(error.localizedDescription)"
+            errorMessage = "Error: \(error.localizedDescription)"
             self.score = nil
         }
     }

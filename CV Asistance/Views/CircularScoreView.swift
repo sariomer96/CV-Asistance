@@ -36,14 +36,14 @@ struct CircularScoreView: View {
      
             VStack {
                 Text("\(score)%")
-                    .font(.title2)
+                    .font(.title3)
                     .bold()
                 Text(scoreLabel)
                     .font(.caption)
                     .foregroundColor(.secondary)
             }
         }
-        .frame(width: 140, height: 140)
+        .frame(width: 85, height: 85)
         .accessibilityElement(children: .combine)
  
     }

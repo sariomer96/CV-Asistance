@@ -7,8 +7,8 @@ actor ResumeAgent {
         guard !cvText.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty else {
             throw ResumeAgentError.emptyCV
         }
- 
-        let result = try await aiService.analyzeCV(cvText)
+        print(cvText)
+        let result = try await aiService.analyzeCv(cvText)
         return result
     }
     func getScore(text: String) -> Int {

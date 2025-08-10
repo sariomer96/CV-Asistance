@@ -36,17 +36,13 @@ struct ResumeInputView: View {
                 Button("CV'yi Analiz Et") {
                     Task {
                         do {
-                           let res =  try await viewModel.analyzeCV()
+                          try  await viewModel.analyzeCV()
                      
                            
                         } catch {
                             print("Hata oluştu: \(error.localizedDescription)")
                         }
                     }
-
-//                    Task {
-//                        await viewModel.analyzeCV()
-//                    }
                 }
                 .buttonStyle(.borderedProminent)
                 .disabled(viewModel.isAnalyzing)

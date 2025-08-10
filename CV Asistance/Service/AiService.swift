@@ -1,8 +1,5 @@
 import Foundation
 
- 
-import Foundation
-
 struct OpenRouterRequest: Encodable {
     let model: String
     let messages: [[String: String]]
@@ -18,12 +15,16 @@ struct OpenRouterResponse: Decodable {
     let choices: [Choice]
 }
 
-class AIService {
+final class AIService {
+    
+    // MARK: - Properties
+    private let modelID = "mistralai/mistral-7b-instruct"
+    private let baseURL = URL(string: "https://openrouter.ai/api/v1/chat/completions")!
+    
+    // MARK: - Public Methods
     
     func extractScore(from text: String) -> Int? {
         let pattern = #"\*{0,2}Final Score:\*{0,2}\s*(\d{1,3})%"#
-
-
         if let regex = try? NSRegularExpression(pattern: pattern),
            let match = regex.firstMatch(in: text, range: NSRange(text.startIndex..., in: text)),
            let range = Range(match.range(at: 1), in: text) {
@@ -31,9 +32,60 @@ class AIService {
         }
         return nil
     }
-
-    func getAPIKey() -> String {
-         
+    
+    func analyzeCv(_ text: String) async throws -> String {
+        let messages = [
+            [
+                "role": "system",
+                "content": """
+                You are a professional CV reviewer.
+                Respond in clear, actionable bullet points.
+                At the end, give an overall score between 0 and 100 that represents the CV's quality.
+                The score must be clearly labeled as 'Final Score: X%'.
+                """
+            ],
+            ["role": "user", "content": "Please review and analyze this CV:\n\(text)"]
+        ]
+        return try await sendChatRequest(messages: messages)
+    }
+    
+    func simplePrompt(_ prompt: String) async throws -> String {
+        let messages = [
+            ["role": "system", "content": "You are a helpful assistant."],
+            ["role": "user", "content": prompt]
+        ]
+        return try await sendChatRequest(messages: messages)
+    }
+    
+    // MARK: - Private Methods
+    
+    private func sendChatRequest(messages: [[String: String]]) async throws -> String {
+        var request = URLRequest(url: baseURL)
+        request.httpMethod = "POST"
+        request.setValue(getAPIKey(), forHTTPHeaderField: "Authorization")
+        request.setValue("application/json", forHTTPHeaderField: "Content-Type")
+        
+        let body = OpenRouterRequest(model: modelID, messages: messages)
+        request.httpBody = try JSONEncoder().encode(body)
+        
+        let (data, response) = try await URLSession.shared.data(for: request)
+        
+        guard let httpResponse = response as? HTTPURLResponse else {
+            throw URLError(.badServerResponse)
+        }
+        
+        guard httpResponse.statusCode == 200 else {
+            let bodyText = String(data: data, encoding: .utf8) ?? "Unknown error"
+            throw NSError(domain: "OpenRouterAPI", code: httpResponse.statusCode, userInfo: [
+                NSLocalizedDescriptionKey: "API error (\(httpResponse.statusCode)): \(bodyText)"
+            ])
+        }
+        
+        let decoded = try JSONDecoder().decode(OpenRouterResponse.self, from: data)
+        return decoded.choices.first?.message.content ?? ""
+    }
+    
+    private func getAPIKey() -> String {
         guard
             let path = Bundle.main.path(forResource: "Environment", ofType: "plist"),
             let dict = NSDictionary(contentsOfFile: path),
@@ -41,56 +93,6 @@ class AIService {
         else {
             fatalError("❌ OPENROUTER_API_KEY not found in Environment.plist")
         }
-        return "Bearer \(key)" // ✅ Burada Bearer ekleniyor
-    }
-
-  
-    private let modelID = "mistralai/mistral-7b-instruct" // ✅ Geçerli ve ücretsiz model
-
-    func analyzeCV(_ text: String) async throws -> String {
-        
-         
-        guard let url = URL(string: "https://openrouter.ai/api/v1/chat/completions") else {
-            throw URLError(.badURL)
-        }
-         let apiKey = getAPIKey()
-        var request = URLRequest(url: url)
-        request.httpMethod = "POST"
-        request.setValue(apiKey, forHTTPHeaderField: "Authorization")
-        request.setValue("application/json", forHTTPHeaderField: "Content-Type")
-
-        let body = OpenRouterRequest(
-            model: modelID,
-            messages: [
-                [
-                      "role": "system",
-                      "content": """
-                      You are a professional CV reviewer.
-                      Respond in clear, actionable bullet points.
-                      At the end, give an overall score between 0 and 100 that represents the CV's quality.
-                      The score must be clearly labeled as 'Final Score: X%'.
-                      """
-                  ],
-                ["role": "user", "content": "Please review and analyze this CV:\n\(text)"]
-            ]
-        )
-
-        request.httpBody = try JSONEncoder().encode(body)
-
-        let (data, response) = try await URLSession.shared.data(for: request)
-
-        guard let httpResponse = response as? HTTPURLResponse else {
-            throw URLError(.badServerResponse)
-        }
-
-        if httpResponse.statusCode != 200 {
-            let bodyText = String(data: data, encoding: .utf8) ?? "Unknown error"
-            throw NSError(domain: "OpenRouterAPI", code: httpResponse.statusCode, userInfo: [
-                NSLocalizedDescriptionKey: "API error (\(httpResponse.statusCode)): \(bodyText)"
-            ])
-        }
-
-        let decoded = try JSONDecoder().decode(OpenRouterResponse.self, from: data)
-        return decoded.choices.first?.message.content ?? "No analysis result found."
+        return "Bearer \(key)"
     }
 }

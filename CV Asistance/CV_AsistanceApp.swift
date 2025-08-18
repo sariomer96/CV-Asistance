@@ -9,9 +9,13 @@ import SwiftUI
 
 @main
 struct CV_AsistanceApp: App {
+    @StateObject private var chatVM = ChatViewModel()
+    @StateObject private var savedAnalysisStore = SavedAnalysisStore()
     var body: some Scene {
         WindowGroup {
             ContentView()
+                .environmentObject(chatVM)
+                .environmentObject(savedAnalysisStore)
         }
     }
 }

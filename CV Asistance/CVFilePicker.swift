@@ -1,10 +1,10 @@
-import SwiftUI
 import PDFKit
+import SwiftUI
 import UniformTypeIdentifiers
 import ZIPFoundation
 
 struct CVFilePicker: UIViewControllerRepresentable {
-    var onTextExtracted: (String) -> Void
+    var onTextExtracted: (String, String) -> Void
 
     func makeCoordinator() -> Coordinator {
         Coordinator(onTextExtracted: onTextExtracted)
@@ -17,39 +17,41 @@ struct CVFilePicker: UIViewControllerRepresentable {
         return picker
     }
 
-    func updateUIViewController(_ uiViewController: UIDocumentPickerViewController, context: Context) {}
+    func updateUIViewController(_: UIDocumentPickerViewController, context _: Context) {}
 
     class Coordinator: NSObject, UIDocumentPickerDelegate {
-        var onTextExtracted: (String) -> Void
+        var onTextExtracted: (String, String) -> Void
 
-        init(onTextExtracted: @escaping (String) -> Void) {
+        init(onTextExtracted: @escaping (String, String) -> Void) {
             self.onTextExtracted = onTextExtracted
         }
 
-        func documentPicker(_ controller: UIDocumentPickerViewController, didPickDocumentsAt urls: [URL]) {
+        func documentPicker(_: UIDocumentPickerViewController, didPickDocumentsAt urls: [URL]) {
             guard let url = urls.first else { return }
 
+            let fileName = url.lastPathComponent // ✅ Dosya adı alındı
             let fileExtension = url.pathExtension.lowercased()
 
             if fileExtension == "pdf", let pdfDocument = PDFDocument(url: url) {
                 var fullText = ""
-                for pageIndex in 0..<pdfDocument.pageCount {
+                for pageIndex in 0 ..< pdfDocument.pageCount {
                     if let page = pdfDocument.page(at: pageIndex),
-                       let text = page.string {
+                       let text = page.string
+                    {
                         fullText += text + "\n"
                     }
                 }
-                onTextExtracted(fullText)
+                onTextExtracted(fullText, fileName) // ✅ Dosya ismini de dön
             } else if fileExtension == "docx" {
-                extractTextFromDocx(url: url)
+                extractTextFromDocx(url: url, fileName: fileName)
             } else {
-                onTextExtracted("❌ Desteklenmeyen dosya formatı.")
+                onTextExtracted("❌ Desteklenmeyen dosya formatı.", fileName)
             }
         }
 
-        func extractTextFromDocx(url: URL) {
+        func extractTextFromDocx(url: URL, fileName: String) {
             guard let data = try? Data(contentsOf: url) else {
-                onTextExtracted("❌ DOCX dosyası okunamadı.")
+                onTextExtracted("❌ DOCX dosyası okunamadı.", fileName)
                 return
             }
 
@@ -60,17 +62,18 @@ struct CVFilePicker: UIViewControllerRepresentable {
                 let documentXMLURL = tempURL.appendingPathComponent("word/document.xml")
 
                 guard let xmlData = try? Data(contentsOf: documentXMLURL),
-                      let xml = String(data: xmlData, encoding: .utf8) else {
-                    onTextExtracted("❌ DOCX içeriği okunamadı.")
+                      let xml = String(data: xmlData, encoding: .utf8)
+                else {
+                    onTextExtracted("❌ DOCX içeriği okunamadı.", fileName)
                     return
                 }
 
                 let text = xml
                     .replacingOccurrences(of: "<[^>]+>", with: "\n", options: .regularExpression)
                     .replacingOccurrences(of: "\n+", with: "\n", options: .regularExpression)
-                onTextExtracted(text.trimmingCharacters(in: .whitespacesAndNewlines))
+                onTextExtracted(text.trimmingCharacters(in: .whitespacesAndNewlines), fileName) // ✅ Dosya adı ile
             } catch {
-                onTextExtracted("❌ DOCX çıkarma hatası: \(error.localizedDescription)")
+                onTextExtracted("❌ DOCX çıkarma hatası: \(error.localizedDescription)", fileName)
             }
         }
     }

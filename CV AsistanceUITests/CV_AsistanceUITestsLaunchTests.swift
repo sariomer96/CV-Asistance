@@ -8,7 +8,6 @@
 import XCTest
 
 final class CV_AsistanceUITestsLaunchTests: XCTestCase {
-
     override class var runsForEachTargetApplicationUIConfiguration: Bool {
         true
     }

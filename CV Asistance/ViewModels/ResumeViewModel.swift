@@ -4,32 +4,69 @@ import SwiftUI
 @MainActor
 final class ResumeViewModel: ObservableObject {
     @Published var cvText: String = ""
+    @Published var cvName: String = ""
     @Published var isAnalyzing: Bool = false
     @Published var analysisResult: String = ""
-    @Published var errorMessage: String?
+
     @Published var score: Int? = nil
 
+    @Published var showSnackbar: Bool = false
+    @Published var snackbarMessage: String = ""
+
     private let agent = ResumeAgent()
-     
+    private let store: SavedAnalysisStore
+
+    @Published var errorMessage: String? = nil {
+        didSet {
+            if let error = errorMessage, !error.isEmpty {
+                snackbarMessage = error
+                showSnackbar = true
+
+                Task {
+                    try? await Task.sleep(nanoseconds: 3_000_000_000)
+                    withAnimation {
+                        showSnackbar = false
+                    }
+                    errorMessage = nil
+                }
+            }
+        }
+    }
+
+    init(store: SavedAnalysisStore) {
+        self.store = store
+    }
+
     @MainActor
     func analyzeCV() async {
         guard !cvText.isEmpty else {
-            errorMessage = "Lütfen önce CV metni girin."
+            errorMessage = "Please enter your CV first."
             return
         }
 
         isAnalyzing = true
         defer { isAnalyzing = false }
 
-        do { 
-            let result = try await agent.analyze(cvText: cvText )
+        do {
+            let result = try await agent.analyze(cvText: cvText)
             print(result)
-            self.score = await agent.getScore(text: result)
+            score = await agent.getScore(text: result)
             analysisResult = result
-            print(self.score!)
+            print(score!)
         } catch {
             errorMessage = "Error: \(error.localizedDescription)"
-            self.score = nil
+            score = nil
+        }
+    }
+
+    func saveAnalysis() {
+        store.saveAnalysis(cvName: cvName, text: analysisResult)
+        snackbarMessage = "Saved Successfully"
+        showSnackbar = true
+
+        Task {
+            try? await Task.sleep(nanoseconds: 3_000_000_000)
+            showSnackbar = false
         }
     }
 }

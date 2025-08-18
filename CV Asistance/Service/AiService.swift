@@ -9,30 +9,33 @@ struct OpenRouterResponse: Decodable {
     struct Choice: Decodable {
         let message: Message
     }
+
     struct Message: Decodable {
         let content: String
     }
+
     let choices: [Choice]
 }
 
 final class AIService {
-    
     // MARK: - Properties
+
     private let modelID = "mistralai/mistral-7b-instruct"
     private let baseURL = URL(string: "https://openrouter.ai/api/v1/chat/completions")!
-    
+
     // MARK: - Public Methods
-    
+
     func extractScore(from text: String) -> Int? {
         let pattern = #"\*{0,2}Final Score:\*{0,2}\s*(\d{1,3})%"#
         if let regex = try? NSRegularExpression(pattern: pattern),
            let match = regex.firstMatch(in: text, range: NSRange(text.startIndex..., in: text)),
-           let range = Range(match.range(at: 1), in: text) {
+           let range = Range(match.range(at: 1), in: text)
+        {
             return Int(text[range])
         }
         return nil
     }
-    
+
     func analyzeCv(_ text: String) async throws -> String {
         let messages = [
             [
@@ -42,49 +45,49 @@ final class AIService {
                 Respond in clear, actionable bullet points.
                 At the end, give an overall score between 0 and 100 that represents the CV's quality.
                 The score must be clearly labeled as 'Final Score: X%'.
-                """
+                """,
             ],
-            ["role": "user", "content": "Please review and analyze this CV:\n\(text)"]
+            ["role": "user", "content": "Please review and analyze this CV:\n\(text)"],
         ]
         return try await sendChatRequest(messages: messages)
     }
-    
+
     func simplePrompt(_ prompt: String) async throws -> String {
         let messages = [
             ["role": "system", "content": "You are a helpful assistant."],
-            ["role": "user", "content": prompt]
+            ["role": "user", "content": prompt],
         ]
         return try await sendChatRequest(messages: messages)
     }
-    
+
     // MARK: - Private Methods
-    
+
     private func sendChatRequest(messages: [[String: String]]) async throws -> String {
         var request = URLRequest(url: baseURL)
         request.httpMethod = "POST"
         request.setValue(getAPIKey(), forHTTPHeaderField: "Authorization")
         request.setValue("application/json", forHTTPHeaderField: "Content-Type")
-        
+
         let body = OpenRouterRequest(model: modelID, messages: messages)
         request.httpBody = try JSONEncoder().encode(body)
-        
+
         let (data, response) = try await URLSession.shared.data(for: request)
-        
+
         guard let httpResponse = response as? HTTPURLResponse else {
             throw URLError(.badServerResponse)
         }
-        
+
         guard httpResponse.statusCode == 200 else {
             let bodyText = String(data: data, encoding: .utf8) ?? "Unknown error"
             throw NSError(domain: "OpenRouterAPI", code: httpResponse.statusCode, userInfo: [
-                NSLocalizedDescriptionKey: "API error (\(httpResponse.statusCode)): \(bodyText)"
+                NSLocalizedDescriptionKey: "API error (\(httpResponse.statusCode)): \(bodyText)",
             ])
         }
-        
+
         let decoded = try JSONDecoder().decode(OpenRouterResponse.self, from: data)
         return decoded.choices.first?.message.content ?? ""
     }
-    
+
     private func getAPIKey() -> String {
         guard
             let path = Bundle.main.path(forResource: "Environment", ofType: "plist"),

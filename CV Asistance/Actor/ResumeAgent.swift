@@ -11,8 +11,9 @@ actor ResumeAgent {
         let result = try await aiService.analyzeCv(cvText)
         return result
     }
+
     func getScore(text: String) -> Int {
-        return  aiService.extractScore(from: text) ?? 0
+        return aiService.extractScore(from: text) ?? 0
     }
 
     enum ResumeAgentError: Error, LocalizedError {

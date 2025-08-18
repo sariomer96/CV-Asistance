@@ -5,11 +5,10 @@
 //  Created by Omer on 8.08.2025.
 //
 
-import XCTest
 @testable import CV_Asistance
+import XCTest
 
 final class CV_AsistanceTests: XCTestCase {
-
     override func setUpWithError() throws {
         // Put setup code here. This method is called before the invocation of each test method in the class.
     }
@@ -28,9 +27,8 @@ final class CV_AsistanceTests: XCTestCase {
 
     func testPerformanceExample() throws {
         // This is an example of a performance test case.
-        self.measure {
+        measure {
             // Put the code you want to measure the time of here.
         }
     }
-
 }

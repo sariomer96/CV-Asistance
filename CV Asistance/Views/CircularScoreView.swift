@@ -14,10 +14,10 @@ struct CircularScoreView: View {
 
     private var progressColor: Color {
         switch score {
-        case 0..<40: return .red
-        case 40..<70: return .orange
-        case 70..<90: return .blue
-        default: return .green
+        case 0..<40: return Color.errorRed
+        case 40..<70: return Color.warningOrange
+        case 70..<90: return Color.primaryBlue
+        default: return Color.successGreen
         }
     }
     
@@ -37,10 +37,10 @@ struct CircularScoreView: View {
             // Background circle with subtle shadow
             Circle()
                 .stroke(
-                    Color(.systemGray5),
+                    Color.surfaceTertiary,
                     lineWidth: lineWidth
                 )
-                .shadow(color: .black.opacity(0.05), radius: 8, x: 0, y: 4)
+                .shadow(color: Color.shadowLight, radius: 8, x: 0, y: 4)
             
             // Progress circle with gradient
             Circle()

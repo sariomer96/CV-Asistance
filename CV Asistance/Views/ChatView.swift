@@ -13,14 +13,7 @@ struct ChatView: View {
     var body: some View {
         GeometryReader { geometry in
             ZStack {
-                LinearGradient(
-                    colors: [
-                        Color(.systemBackground),
-                        Color(.systemGray6).opacity(0.3)
-                    ],
-                    startPoint: .topLeading,
-                    endPoint: .bottomTrailing
-                )
+                Color.gradientBackground
                 .ignoresSafeArea()
                 
                 VStack(spacing: 0) {

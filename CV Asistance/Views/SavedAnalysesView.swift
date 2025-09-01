@@ -24,7 +24,7 @@ struct SavedAnalysesView: View {
                             HStack {
                                 Image(systemName: "doc.text")
                                     .font(.title2)
-                                    .foregroundColor(.blue)
+                                    .foregroundColor(Color.primaryBlue)
                                 Text(analysis.cvName)
                                     .font(.headline)
                             }

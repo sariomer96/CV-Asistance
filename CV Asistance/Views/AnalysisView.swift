@@ -23,14 +23,7 @@ struct AnalysisView: View {
             GeometryReader { geometry in
                 ZStack {
                     // Background gradient
-                    LinearGradient(
-                        colors: [
-                            Color(.systemBackground),
-                            Color(.systemGray6).opacity(0.3)
-                        ],
-                        startPoint: .topLeading,
-                        endPoint: .bottomTrailing
-                    )
+                    Color.gradientBackground
                     .ignoresSafeArea()
                     
                     VStack(spacing: 0) {
@@ -91,24 +84,20 @@ struct AnalysisView: View {
                 ZStack {
                     Circle()
                         .fill(
-                            LinearGradient(
-                                colors: [.blue, .blue.opacity(0.8)],
-                                startPoint: .topLeading,
-                                endPoint: .bottomTrailing
-                            )
+                            Color.gradientPrimary
                         )
                         .frame(
                             width: responsiveFontSize(50, geometry: geometry),
                             height: responsiveFontSize(50, geometry: geometry)
                         )
-                        .shadow(color: .blue.opacity(0.3), radius: 10, x: 0, y: 5)
+                        .shadow(color: Color.primaryBlue.opacity(0.3), radius: 10, x: 0, y: 5)
                     
                     Image(systemName: "bookmark.fill")
                         .font(.system(
                             size: responsiveFontSize(20, geometry: geometry),
                             weight: .medium
                         ))
-                        .foregroundColor(.white)
+                        .foregroundColor(Color.textInverse)
                 }
             }
             .buttonStyle(.plain)
@@ -123,7 +112,7 @@ struct AnalysisView: View {
             ZStack {
                 // Background circle
                 Circle()
-                    .stroke(Color.blue.opacity(0.2), lineWidth: responsiveFontSize(8, geometry: geometry))
+                    .stroke(Color.primaryBlue.opacity(0.2), lineWidth: responsiveFontSize(8, geometry: geometry))
                     .frame(
                         width: responsiveFontSize(80, geometry: geometry),
                         height: responsiveFontSize(80, geometry: geometry)
@@ -134,7 +123,7 @@ struct AnalysisView: View {
                     .trim(from: 0, to: 0.7)
                     .stroke(
                         LinearGradient(
-                            colors: [.blue, .blue.opacity(0.6)],
+                            colors: [Color.primaryBlue, Color.primaryBlueLight],
                             startPoint: .topLeading,
                             endPoint: .bottomTrailing
                         ),
@@ -153,7 +142,7 @@ struct AnalysisView: View {
                 HStack(spacing: 4) {
                     ForEach(0..<3) { index in
                         Circle()
-                            .fill(Color.blue)
+                            .fill(Color.primaryBlue)
                             .frame(
                                 width: responsiveFontSize(8, geometry: geometry),
                                 height: responsiveFontSize(8, geometry: geometry)

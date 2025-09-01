@@ -19,14 +19,7 @@ struct AnalysisDetailView: View {
         GeometryReader { geometry in
             ZStack {
                 // Background gradient
-                LinearGradient(
-                    colors: [
-                        Color(.systemBackground),
-                        Color(.systemGray6).opacity(0.3)
-                    ],
-                    startPoint: .topLeading,
-                    endPoint: .bottomTrailing
-                )
+                Color.gradientBackground
                 .ignoresSafeArea()
                 
                 ScrollView {
@@ -45,7 +38,7 @@ struct AnalysisDetailView: View {
                 }
             }
         }
-        .navigationTitle(analysis.cvName)
+//        .navigationTitle(analysis.cvName)
         .navigationBarTitleDisplayMode(.large)
     }
     
@@ -73,24 +66,20 @@ struct AnalysisDetailView: View {
                 ZStack {
                     Circle()
                         .fill(
-                            LinearGradient(
-                                colors: [.blue, .blue.opacity(0.8)],
-                                startPoint: .topLeading,
-                                endPoint: .bottomTrailing
-                            )
+                            Color.gradientPrimary
                         )
                         .frame(
                             width: responsiveFontSize(50, geometry: geometry),
                             height: responsiveFontSize(50, geometry: geometry)
                         )
-                        .shadow(color: .blue.opacity(0.3), radius: 10, x: 0, y: 5)
+                        .shadow(color: Color.primaryBlue.opacity(0.3), radius: 10, x: 0, y: 5)
                     
                     Image(systemName: "doc.text.magnifyingglass")
                         .font(.system(
                             size: responsiveFontSize(24, geometry: geometry),
                             weight: .medium
                         ))
-                        .foregroundColor(.white)
+                        .foregroundColor(Color.textInverse)
                 }
                 
                 VStack(alignment: .leading, spacing: 8) {

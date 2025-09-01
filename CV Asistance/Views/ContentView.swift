@@ -38,7 +38,7 @@ struct ContentView: View {
                     }
                 }
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
-                .background(Color(.systemBackground))
+                .background(Color.backgroundPrimary)
 
                 VStack {
                     Spacer()
@@ -48,8 +48,8 @@ struct ContentView: View {
                             .fill(
                                 LinearGradient(
                                     colors: [
-                                        Color(.systemBackground),
-                                        Color(.systemGray6).opacity(0.8)
+                                        Color.surfacePrimary,
+                                        Color.surfaceSecondary.opacity(0.9)
                                     ],
                                     startPoint: .top,
                                     endPoint: .bottom
@@ -60,8 +60,8 @@ struct ContentView: View {
                                     .stroke(
                                         LinearGradient(
                                             colors: [
-                                                Color(.systemGray4).opacity(0.3),
-                                                Color(.systemGray5).opacity(0.1)
+                                                Color.borderPrimary.opacity(0.3),
+                                                Color.borderSecondary.opacity(0.2)
                                             ],
                                             startPoint: .top,
                                             endPoint: .bottom
@@ -70,7 +70,7 @@ struct ContentView: View {
                                     )
                             )
                             .shadow(
-                                color: .black.opacity(0.08),
+                                color: Color.shadowMedium,
                                 radius: 20,
                                 x: 0,
                                 y: -8
@@ -87,27 +87,23 @@ struct ContentView: View {
                                 VStack(spacing: 6) {
                                     Image(systemName: "chart.bar.doc.horizontal.fill")
                                         .font(.system(size: notchRadius * 0.7, weight: .medium))
-                                        .foregroundColor(selectedTab == 0 ? .white : .gray)
+                                        .foregroundColor(selectedTab == 0 ? Color.textInverse : Color.textSecondary)
                                         .frame(width: notchRadius * 1.2, height: notchRadius * 1.2)
                                         .background {
                                             if selectedTab == 0 {
                                                 Circle()
                                                     .fill(
                                                         AnyShapeStyle(
-                                                            LinearGradient(
-                                                                colors: [.blue, .blue.opacity(0.8)],
-                                                                startPoint: .topLeading,
-                                                                endPoint: .bottomTrailing
-                                                            )
+                                                            Color.gradientPrimary
                                                         )
                                                     )
                                             } else {
                                                 Circle()
-                                                    .fill(AnyShapeStyle(Color(.systemGray5)))
+                                                    .fill(AnyShapeStyle(Color.surfaceTertiary))
                                             }
                                         }
                                         .shadow(
-                                            color: selectedTab == 0 ? .blue.opacity(0.3) : .clear,
+                                            color: selectedTab == 0 ? Color.primaryBlue.opacity(0.3) : .clear,
                                             radius: 8,
                                             x: 0,
                                             y: 4
@@ -115,7 +111,7 @@ struct ContentView: View {
                                     
                                     Text(analyseText)
                                         .font(.system(size: notchRadius * 0.4, weight: .medium))
-                                        .foregroundColor(selectedTab == 0 ? .blue : .gray)
+                                        .foregroundColor(selectedTab == 0 ? Color.primaryBlue : Color.textSecondary)
                                 }
                                 .scaleEffect(selectedTab == 0 ? 1.05 : 1.0)
                                 .animation(.easeInOut(duration: 0.2), value: selectedTab)
@@ -134,27 +130,23 @@ struct ContentView: View {
                                 VStack(spacing: 6) {
                                     Image(systemName: "ellipsis.message")
                                         .font(.system(size: notchRadius * 0.7, weight: .medium))
-                                        .foregroundColor(selectedTab == 1 ? .white : .gray)
+                                        .foregroundColor(selectedTab == 1 ? Color.textInverse : Color.textSecondary)
                                         .frame(width: notchRadius * 1.2, height: notchRadius * 1.2)
                                         .background {
                                             if selectedTab == 1 {
                                                 Circle()
                                                     .fill(
                                                         AnyShapeStyle(
-                                                            LinearGradient(
-                                                                colors: [.blue, .blue.opacity(0.8)],
-                                                                startPoint: .topLeading,
-                                                                endPoint: .bottomTrailing
-                                                            )
+                                                            Color.gradientPrimary
                                                         )
                                                     )
                                             } else {
                                                 Circle()
-                                                    .fill(AnyShapeStyle(Color(.systemGray5)))
+                                                    .fill(AnyShapeStyle(Color.surfaceTertiary))
                                             }
                                         }
                                         .shadow(
-                                            color: selectedTab == 1 ? .blue.opacity(0.3) : .clear,
+                                            color: selectedTab == 1 ? Color.primaryBlue.opacity(0.3) : .clear,
                                             radius: 8,
                                             x: 0,
                                             y: 4
@@ -162,7 +154,7 @@ struct ContentView: View {
                                     
                                     Text(aiChatText)
                                         .font(.system(size: notchRadius * 0.4, weight: .medium))
-                                        .foregroundColor(selectedTab == 1 ? .blue : .gray)
+                                        .foregroundColor(selectedTab == 1 ? Color.primaryBlue : Color.textSecondary)
                                 }
                                 .scaleEffect(selectedTab == 1 ? 1.05 : 1.0)
                                 .animation(.easeInOut(duration: 0.2), value: selectedTab)
@@ -182,7 +174,7 @@ struct ContentView: View {
                                 Circle()
                                     .fill(
                                         LinearGradient(
-                                            colors: [.blue.opacity(0.1), .blue.opacity(0.1)],
+                                            colors: [Color.primaryBlue.opacity(0.1), Color.primaryBlue.opacity(0.1)],
                                             startPoint: .topLeading,
                                             endPoint: .bottomTrailing
                                         )
@@ -196,17 +188,12 @@ struct ContentView: View {
                                     .foregroundColor(.white)
                                     .frame(width: plusButtonSize, height: plusButtonSize)
                                     .background(
-                                        LinearGradient(
-                                            colors: [.blue, .blue.opacity(0.8)],
-                                            startPoint: .topLeading,
-                                            endPoint: .bottomTrailing
-                                        )
+                                        Color.gradientPrimary
                                     )
                                     .clipShape(Circle())
                                     .shadow(
-                                        color: .blue.opacity(0.2),
+                                        color: Color.primaryBlue.opacity(0.2),
                                         radius: 15
-                                       
                                     )
                                     .overlay(
                                         Circle()

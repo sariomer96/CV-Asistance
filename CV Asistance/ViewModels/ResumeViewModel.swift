@@ -14,7 +14,7 @@ final class ResumeViewModel: ObservableObject {
     @Published var snackbarMessage: String = ""
 
     private let agent = ResumeAgent()
-    private let store: SavedAnalysisStore
+    private var store: SavedAnalysisStore
 
     @Published var errorMessage: String? = nil {
         didSet {
@@ -35,6 +35,10 @@ final class ResumeViewModel: ObservableObject {
 
     init(store: SavedAnalysisStore) {
         self.store = store
+    }
+
+    func updateStore(_ newStore: SavedAnalysisStore) {
+        self.store = newStore
     }
 
     @MainActor

@@ -29,7 +29,7 @@ struct CVFilePicker: UIViewControllerRepresentable {
         func documentPicker(_: UIDocumentPickerViewController, didPickDocumentsAt urls: [URL]) {
             guard let url = urls.first else { return }
 
-            let fileName = url.lastPathComponent // ✅ Dosya adı alındı
+            let fileName = url.lastPathComponent
             let fileExtension = url.pathExtension.lowercased()
 
             if fileExtension == "pdf", let pdfDocument = PDFDocument(url: url) {
@@ -41,7 +41,7 @@ struct CVFilePicker: UIViewControllerRepresentable {
                         fullText += text + "\n"
                     }
                 }
-                onTextExtracted(fullText, fileName) // ✅ Dosya ismini de dön
+                onTextExtracted(fullText, fileName)
             } else if fileExtension == "docx" {
                 extractTextFromDocx(url: url, fileName: fileName)
             } else {
@@ -71,7 +71,7 @@ struct CVFilePicker: UIViewControllerRepresentable {
                 let text = xml
                     .replacingOccurrences(of: "<[^>]+>", with: "\n", options: .regularExpression)
                     .replacingOccurrences(of: "\n+", with: "\n", options: .regularExpression)
-                onTextExtracted(text.trimmingCharacters(in: .whitespacesAndNewlines), fileName) // ✅ Dosya adı ile
+                onTextExtracted(text.trimmingCharacters(in: .whitespacesAndNewlines), fileName)
             } catch {
                 onTextExtracted("❌ DOCX çıkarma hatası: \(error.localizedDescription)", fileName)
             }

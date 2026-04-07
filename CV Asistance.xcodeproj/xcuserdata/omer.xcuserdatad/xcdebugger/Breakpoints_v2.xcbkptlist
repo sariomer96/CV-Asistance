@@ -18,68 +18,6 @@
             endingLineNumber = "54"
             landmarkName = "analyzeCV()"
             landmarkType = "7">
-            <Locations>
-               <Location
-                  uuid = "8A8197D8-6745-48A5-9520-76E2454BBFD3 - 6e4df734282fa0f2"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "(5) suspend resume partial function for CV_Asistance.ResumeViewModel.analyzeCV() async -&gt; ()"
-                  moduleName = "CV Asistance"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/omer/Desktop/CV%20Asistance/CV%20Asistance/ViewModels/ResumeViewModel.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "27"
-                  endingLineNumber = "27"
-                  offsetFromSymbolStart = "157">
-               </Location>
-               <Location
-                  uuid = "8A8197D8-6745-48A5-9520-76E2454BBFD3 - 25500e1e38f46cf0"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "(3) suspend resume partial function for CV_Asistance.ResumeViewModel.analyzeCV() async -&gt; ()"
-                  moduleName = "CV Asistance"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/omer/Desktop/CV%20Asistance/CV%20Asistance/ViewModels/ResumeViewModel.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "27"
-                  endingLineNumber = "27"
-                  offsetFromSymbolStart = "298">
-               </Location>
-               <Location
-                  uuid = "8A8197D8-6745-48A5-9520-76E2454BBFD3 - c2d3328920890af3"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "(4) suspend resume partial function for CV_Asistance.ResumeViewModel.analyzeCV() async -&gt; ()"
-                  moduleName = "CV Asistance"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/omer/Desktop/CV%20Asistance/CV%20Asistance/ViewModels/ResumeViewModel.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "27"
-                  endingLineNumber = "27"
-                  offsetFromSymbolStart = "21">
-               </Location>
-               <Location
-                  uuid = "8A8197D8-6745-48A5-9520-76E2454BBFD3 - 6e4df734282fa0f2"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "(5) suspend resume partial function for CV_Asistance.ResumeViewModel.analyzeCV() async -&gt; ()"
-                  moduleName = "CV Asistance"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/omer/Desktop/CV%20Asistance/CV%20Asistance/ViewModels/ResumeViewModel.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "27"
-                  endingLineNumber = "27"
-                  offsetFromSymbolStart = "65">
-               </Location>
-            </Locations>
          </BreakpointContent>
       </BreakpointProxy>
       <BreakpointProxy
@@ -96,38 +34,6 @@
             endingLineNumber = "22"
             landmarkName = "sendMessage(_:)"
             landmarkType = "7">
-            <Locations>
-               <Location
-                  uuid = "DF056966-5944-40D3-B7D0-E4839CACBDC4 - a650b22a7c34963e"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "CV_Asistance.ChatViewModel.init() -&gt; CV_Asistance.ChatViewModel"
-                  moduleName = "CV Asistance"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/omer/Desktop/CV%20Asistance/CV%20Asistance/ViewModels/ChatViewModel.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "22"
-                  endingLineNumber = "22"
-                  offsetFromSymbolStart = "289">
-               </Location>
-               <Location
-                  uuid = "DF056966-5944-40D3-B7D0-E4839CACBDC4 - b2761ad801cf571d"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "(1) suspend resume partial function for CV_Asistance.ChatViewModel.sendMessage(Swift.String) async -&gt; ()"
-                  moduleName = "CV Asistance"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/omer/Desktop/CV%20Asistance/CV%20Asistance/ViewModels/ChatViewModel.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "22"
-                  endingLineNumber = "22"
-                  offsetFromSymbolStart = "522">
-               </Location>
-            </Locations>
          </BreakpointContent>
       </BreakpointProxy>
       <BreakpointProxy
@@ -144,68 +50,6 @@
             endingLineNumber = "25"
             landmarkName = "sendMessage(_:)"
             landmarkType = "7">
-            <Locations>
-               <Location
-                  uuid = "10BEB70D-46AD-4ED4-AE66-9BF9ECFF44E5 - b2761ad801cf69c7"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "(1) suspend resume partial function for CV_Asistance.ChatViewModel.sendMessage(Swift.String) async -&gt; ()"
-                  moduleName = "CV Asistance"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/omer/Desktop/CV%20Asistance/CV%20Asistance/ViewModels/ChatViewModel.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "32"
-                  endingLineNumber = "32"
-                  offsetFromSymbolStart = "546">
-               </Location>
-               <Location
-                  uuid = "10BEB70D-46AD-4ED4-AE66-9BF9ECFF44E5 - bddf0e2b94eac1ad"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "(2) await resume partial function for CV_Asistance.ChatViewModel.sendMessage(Swift.String) async -&gt; ()"
-                  moduleName = "CV Asistance"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/omer/Desktop/CV%20Asistance/CV%20Asistance/ViewModels/ChatViewModel.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "32"
-                  endingLineNumber = "32"
-                  offsetFromSymbolStart = "62">
-               </Location>
-               <Location
-                  uuid = "10BEB70D-46AD-4ED4-AE66-9BF9ECFF44E5 - c32b655e802c2fc5"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "(3) suspend resume partial function for CV_Asistance.ChatViewModel.sendMessage(Swift.String) async -&gt; ()"
-                  moduleName = "CV Asistance"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/omer/Desktop/CV%20Asistance/CV%20Asistance/ViewModels/ChatViewModel.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "32"
-                  endingLineNumber = "32"
-                  offsetFromSymbolStart = "151">
-               </Location>
-               <Location
-                  uuid = "10BEB70D-46AD-4ED4-AE66-9BF9ECFF44E5 - 449f51dc0bb4ec4"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "(4) suspend resume partial function for CV_Asistance.ChatViewModel.sendMessage(Swift.String) async -&gt; ()"
-                  moduleName = "CV Asistance"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/omer/Desktop/CV%20Asistance/CV%20Asistance/ViewModels/ChatViewModel.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "32"
-                  endingLineNumber = "32"
-                  offsetFromSymbolStart = "207">
-               </Location>
-            </Locations>
          </BreakpointContent>
       </BreakpointProxy>
       <BreakpointProxy
@@ -222,38 +66,6 @@
             endingLineNumber = "26"
             landmarkName = "sendMessage(_:)"
             landmarkType = "7">
-            <Locations>
-               <Location
-                  uuid = "1E347B20-5340-434D-94F7-5BEE90FDE2B5 - b2761ad801cf6899"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "(1) suspend resume partial function for CV_Asistance.ChatViewModel.sendMessage(Swift.String) async -&gt; ()"
-                  moduleName = "CV Asistance"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/omer/Desktop/CV%20Asistance/CV%20Asistance/ViewModels/ChatViewModel.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "26"
-                  endingLineNumber = "26"
-                  offsetFromSymbolStart = "287">
-               </Location>
-               <Location
-                  uuid = "1E347B20-5340-434D-94F7-5BEE90FDE2B5 - c32b655e802c2e9b"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "(3) suspend resume partial function for CV_Asistance.ChatViewModel.sendMessage(Swift.String) async -&gt; ()"
-                  moduleName = "CV Asistance"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/omer/Desktop/CV%20Asistance/CV%20Asistance/ViewModels/ChatViewModel.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "26"
-                  endingLineNumber = "26"
-                  offsetFromSymbolStart = "207">
-               </Location>
-            </Locations>
          </BreakpointContent>
       </BreakpointProxy>
       <BreakpointProxy
@@ -286,143 +98,6 @@
             endingLineNumber = "19"
             landmarkName = "SavedAnalysisStore"
             landmarkType = "3">
-            <Locations>
-               <Location
-                  uuid = "9E84EC9C-6882-4A2E-B6F5-F393607C7840 - f612622e43e9c94b"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "property wrapper backing initializer of CV_Asistance.SavedAnalysisStore.savedAnalyses : Swift.Array&lt;CV_Asistance.SavedAnalysis&gt;"
-                  moduleName = "CV Asistance"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/omer/Desktop/CV%20Asistance/CV%20Asistance/ViewModels/SavedAnalysisStore.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "0"
-                  endingLineNumber = "0"
-                  offsetFromSymbolStart = "24">
-               </Location>
-               <Location
-                  uuid = "9E84EC9C-6882-4A2E-B6F5-F393607C7840 - e1810d2d382f5333"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "CV_Asistance.SavedAnalysisStore.savedAnalyses.getter : Swift.Array&lt;CV_Asistance.SavedAnalysis&gt;"
-                  moduleName = "CV Asistance"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/omer/Desktop/CV%20Asistance/CV%20Asistance/ViewModels/SavedAnalysisStore.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "0"
-                  endingLineNumber = "0"
-                  offsetFromSymbolStart = "23">
-               </Location>
-               <Location
-                  uuid = "9E84EC9C-6882-4A2E-B6F5-F393607C7840 - d749cf077f9daac"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "CV_Asistance.SavedAnalysisStore.savedAnalyses.setter : Swift.Array&lt;CV_Asistance.SavedAnalysis&gt;"
-                  moduleName = "CV Asistance"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/omer/Desktop/CV%20Asistance/CV%20Asistance/ViewModels/SavedAnalysisStore.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "19"
-                  endingLineNumber = "19"
-                  offsetFromSymbolStart = "0">
-               </Location>
-               <Location
-                  uuid = "9E84EC9C-6882-4A2E-B6F5-F393607C7840 - 3173b0b4595eaba3"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "CV_Asistance.SavedAnalysisStore.savedAnalyses.modify : Swift.Array&lt;CV_Asistance.SavedAnalysis&gt;"
-                  moduleName = "CV Asistance"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/omer/Desktop/CV%20Asistance/CV%20Asistance/ViewModels/SavedAnalysisStore.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "19"
-                  endingLineNumber = "19"
-                  offsetFromSymbolStart = "0">
-               </Location>
-               <Location
-                  uuid = "9E84EC9C-6882-4A2E-B6F5-F393607C7840 - 8c395c8bfe9a8dca"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "CV_Asistance.SavedAnalysisStore.savedAnalyses.modify : Swift.Array&lt;CV_Asistance.SavedAnalysis&gt; with unmangled suffix &quot;.resume.0&quot;"
-                  moduleName = "CV Asistance"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/omer/Desktop/CV%20Asistance/%3Ccompiler-generated%3E"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "0"
-                  endingLineNumber = "0"
-                  offsetFromSymbolStart = "18">
-               </Location>
-               <Location
-                  uuid = "9E84EC9C-6882-4A2E-B6F5-F393607C7840 - 9dfba1bef7a42c1e"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "CV_Asistance.SavedAnalysisStore.$savedAnalyses.getter : Combine.Published&lt;Swift.Array&lt;CV_Asistance.SavedAnalysis&gt;&gt;.Publisher"
-                  moduleName = "CV Asistance"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/omer/Desktop/CV%20Asistance/CV%20Asistance/ViewModels/SavedAnalysisStore.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "19"
-                  endingLineNumber = "19"
-                  offsetFromSymbolStart = "0">
-               </Location>
-               <Location
-                  uuid = "9E84EC9C-6882-4A2E-B6F5-F393607C7840 - 5e01f5fe5560848f"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "CV_Asistance.SavedAnalysisStore.$savedAnalyses.setter : Combine.Published&lt;Swift.Array&lt;CV_Asistance.SavedAnalysis&gt;&gt;.Publisher"
-                  moduleName = "CV Asistance"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/omer/Desktop/CV%20Asistance/%3Ccompiler-generated%3E"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "0"
-                  endingLineNumber = "0"
-                  offsetFromSymbolStart = "30">
-               </Location>
-               <Location
-                  uuid = "9E84EC9C-6882-4A2E-B6F5-F393607C7840 - 32296ef92f7a167c"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "CV_Asistance.SavedAnalysisStore.$savedAnalyses.modify : Combine.Published&lt;Swift.Array&lt;CV_Asistance.SavedAnalysis&gt;&gt;.Publisher"
-                  moduleName = "CV Asistance"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/omer/Desktop/CV%20Asistance/%3Ccompiler-generated%3E"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "0"
-                  endingLineNumber = "0"
-                  offsetFromSymbolStart = "44">
-               </Location>
-               <Location
-                  uuid = "9E84EC9C-6882-4A2E-B6F5-F393607C7840 - c7097564fffdf702"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "CV_Asistance.SavedAnalysisStore.$savedAnalyses.modify : Combine.Published&lt;Swift.Array&lt;CV_Asistance.SavedAnalysis&gt;&gt;.Publisher with unmangled suffix &quot;.resume.0&quot;"
-                  moduleName = "CV Asistance"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/omer/Desktop/CV%20Asistance/%3Ccompiler-generated%3E"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "0"
-                  endingLineNumber = "0"
-                  offsetFromSymbolStart = "20">
-               </Location>
-            </Locations>
          </BreakpointContent>
       </BreakpointProxy>
       <BreakpointProxy
@@ -441,49 +116,46 @@
             landmarkType = "14">
             <Locations>
                <Location
-                  uuid = "9F45051A-2C77-45C2-B4A9-12D0964CA3C6 - 6b1fcbc9efe17fec"
+                  uuid = "9F45051A-2C77-45C2-B4A9-12D0964CA3C6 - c3acbcdab1509e25"
                   shouldBeEnabled = "Yes"
                   ignoreCount = "0"
                   continueAfterRunningActions = "No"
                   symbolName = "CV_Asistance.SavedAnalysesView.store.getter : CV_Asistance.SavedAnalysisStore"
-                  moduleName = "CV Asistance"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/omer/Desktop/CV%20Asistance/CV%20Asistance/Views/SavedAnalysesView.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "0"
-                  endingLineNumber = "0"
-                  offsetFromSymbolStart = "23">
-               </Location>
-               <Location
-                  uuid = "9F45051A-2C77-45C2-B4A9-12D0964CA3C6 - 36ff186653263e6f"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "CV_Asistance.SavedAnalysesView.$store.getter : SwiftUI.EnvironmentObject&lt;CV_Asistance.SavedAnalysisStore&gt;.Wrapper"
-                  moduleName = "CV Asistance"
+                  moduleName = "CV Asistance.debug.dylib"
                   usesParentBreakpointCondition = "Yes"
                   urlString = "file:///Users/omer/Desktop/CV%20Asistance/CV%20Asistance/Views/SavedAnalysesView.swift"
                   startingColumnNumber = "9223372036854775807"
                   endingColumnNumber = "9223372036854775807"
                   startingLineNumber = "6"
-                  endingLineNumber = "6"
-                  offsetFromSymbolStart = "0">
+                  endingLineNumber = "6">
                </Location>
                <Location
-                  uuid = "9F45051A-2C77-45C2-B4A9-12D0964CA3C6 - 7d1dea3576a87134"
+                  uuid = "9F45051A-2C77-45C2-B4A9-12D0964CA3C6 - 9e4c6f750d97dcec"
                   shouldBeEnabled = "Yes"
                   ignoreCount = "0"
                   continueAfterRunningActions = "No"
-                  symbolName = "default argument 0 of CV_Asistance.SavedAnalysesView.init(store: SwiftUI.EnvironmentObject&lt;CV_Asistance.SavedAnalysisStore&gt;) -&gt; CV_Asistance.SavedAnalysesView"
-                  moduleName = "CV Asistance"
+                  symbolName = "CV_Asistance.SavedAnalysesView.$store.getter : SwiftUI.EnvironmentObject&lt;CV_Asistance.SavedAnalysisStore&gt;.Wrapper"
+                  moduleName = "CV Asistance.debug.dylib"
                   usesParentBreakpointCondition = "Yes"
                   urlString = "file:///Users/omer/Desktop/CV%20Asistance/CV%20Asistance/Views/SavedAnalysesView.swift"
                   startingColumnNumber = "9223372036854775807"
                   endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "0"
-                  endingLineNumber = "0"
-                  offsetFromSymbolStart = "12">
+                  startingLineNumber = "6"
+                  endingLineNumber = "6">
+               </Location>
+               <Location
+                  uuid = "9F45051A-2C77-45C2-B4A9-12D0964CA3C6 - d5ae9d26281990fd"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "default argument 0 of CV_Asistance.SavedAnalysesView.init(store: SwiftUI.EnvironmentObject&lt;CV_Asistance.SavedAnalysisStore&gt;) -&gt; CV_Asistance.SavedAnalysesView"
+                  moduleName = "CV Asistance.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/omer/Desktop/CV%20Asistance/CV%20Asistance/Views/SavedAnalysesView.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "6"
+                  endingLineNumber = "6">
                </Location>
             </Locations>
          </BreakpointContent>

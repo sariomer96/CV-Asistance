@@ -60,13 +60,14 @@ struct ChatView: View {
                 .padding(.top, responsivePadding(geometry))
                 .padding(.bottom, 80)
             }
-            .onChange(of: viewModel.messages.count) { oldValue, newValue in
+            .onChange(of: viewModel.messages.count) { _ in
                 if let lastID = viewModel.messages.last?.id {
                     withAnimation(.easeOut(duration: 0.3)) {
                         proxy.scrollTo(lastID, anchor: .bottom)
                     }
                 }
             }
+
         }
     }
     

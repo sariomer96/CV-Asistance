@@ -28,7 +28,7 @@ struct OpenRouterErrorResponse: Decodable {
 }
 
 final class AIService {
-    private let modelID = "mistralai/mistral-nemo"
+    private let modelID = "google/gemma-4-31b-it:free"
     private let baseURL = URL(string: "https://openrouter.ai/api/v1/chat/completions")!
 
     func extractScore(from text: String) -> Int? {
